@@ -1,0 +1,32 @@
+{
+  "name": "@fusionpay/app-shell",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.tsx",
+  "types": "./src/index.tsx",
+  "exports": {
+    ".": "./src/index.tsx"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@fusionpay/auth": "workspace:*",
+    "@fusionpay/brand": "workspace:*",
+    "@fusionpay/feature-config": "workspace:*",
+    "@fusionpay/runtime": "workspace:*",
+    "@fusionpay/storage": "workspace:*",
+    "@fusionpay/theme": "workspace:*",
+    "@fusionpay/types": "workspace:*",
+    "@fusionpay/ui": "workspace:*",
+    "expo-router": "~55.0.5",
+    "expo-status-bar": "~55.0.4",
+    "react": "19.2.0",
+    "react-native": "0.83.6",
+    "react-native-safe-area-context": "~5.6.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0"
+  }
+}

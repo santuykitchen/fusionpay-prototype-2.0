@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "jsx": "react-native",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    "paths": {
+      "@fusionpay/api-client": ["./packages/api-client/src"],
+      "@fusionpay/app-shell": ["./packages/app-shell/src"],
+      "@fusionpay/auth": ["./packages/auth/src"],
+      "@fusionpay/brand": ["./packages/brand/src"],
+      "@fusionpay/extension-client-a": ["./packages/extensions/client-a/src"],
+      "@fusionpay/feature-config": ["./packages/feature-config/src"],
+      "@fusionpay/module-registry": ["./packages/modules/registry/src"],
+      "@fusionpay/module-rewards": ["./packages/modules/rewards/src"],
+      "@fusionpay/module-staking": ["./packages/modules/staking/src"],
+      "@fusionpay/module-swap": ["./packages/modules/swap/src"],
+      "@fusionpay/runtime": ["./packages/runtime/src"],
+      "@fusionpay/storage": ["./packages/storage/src"],
+      "@fusionpay/theme": ["./packages/theme/src"],
+      "@fusionpay/transaction": ["./packages/transaction/src"],
+      "@fusionpay/types": ["./packages/types/src"],
+      "@fusionpay/ui": ["./packages/ui/src"],
+      "@fusionpay/user": ["./packages/user/src"],
+      "@fusionpay/wallet": ["./packages/wallet/src"]
+    },
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "ES2022"
+  }
+}

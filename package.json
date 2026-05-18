@@ -1,0 +1,27 @@
+{
+  "name": "fusionpay-wallet-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Universal wallet app/webapp monorepo for FusionPay.",
+  "packageManager": "pnpm@10.13.1",
+  "scripts": {
+    "dev": "turbo dev --parallel",
+    "dev:fusionpay": "pnpm --filter @fusionpay/app-fusionpay dev",
+    "dev:client-a": "pnpm --filter @fusionpay/app-client-a dev",
+    "web:fusionpay": "pnpm --filter @fusionpay/app-fusionpay web",
+    "web:client-a": "pnpm --filter @fusionpay/app-client-a web",
+    "ios:fusionpay": "pnpm --filter @fusionpay/app-fusionpay ios",
+    "ios:client-a": "pnpm --filter @fusionpay/app-client-a ios",
+    "android:fusionpay": "pnpm --filter @fusionpay/app-fusionpay android",
+    "android:client-a": "pnpm --filter @fusionpay/app-client-a android",
+    "typecheck": "turbo typecheck"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.6",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20.19.4",
+    "pnpm": ">=10.0.0"
+  }
+}

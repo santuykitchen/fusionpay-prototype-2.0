@@ -1,0 +1,40 @@
+{
+  "name": "@fusionpay/app-client-a",
+  "version": "0.1.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "dev": "expo start",
+    "web": "expo start --web",
+    "ios": "expo start --ios",
+    "android": "expo start --android",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@fusionpay/app-shell": "workspace:*",
+    "@fusionpay/auth": "workspace:*",
+    "@fusionpay/brand": "workspace:*",
+    "@fusionpay/extension-client-a": "workspace:*",
+    "@fusionpay/feature-config": "workspace:*",
+    "@fusionpay/module-registry": "workspace:*",
+    "@fusionpay/theme": "workspace:*",
+    "@fusionpay/transaction": "workspace:*",
+    "@fusionpay/ui": "workspace:*",
+    "@fusionpay/user": "workspace:*",
+    "@fusionpay/wallet": "workspace:*",
+    "expo": "^55.0.0",
+    "expo-constants": "~55.0.16",
+    "expo-linking": "~55.0.15",
+    "expo-router": "~55.0.5",
+    "expo-status-bar": "~55.0.4",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-native": "0.83.6",
+    "react-native-safe-area-context": "~5.6.2",
+    "react-native-screens": "~4.23.0",
+    "react-native-web": "~0.21.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0"
+  }
+}
